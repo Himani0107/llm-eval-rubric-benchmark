@@ -1,0 +1,16 @@
+prompt_id,category,prompt
+P01,Coding / Debugging,Find and fix the off-by-one bug in this C++ binary search: while(l < r) { int mid = (l+r)/2; if(a[mid] == target) return mid; else if(a[mid] < target) l = mid; else r = mid - 1; }
+P02,Coding / Debugging,"Write a Python function to check if a string is a palindrome, ignoring case and non-alphanumeric characters. Include time and space complexity."
+P03,Coding / Debugging,Explain the difference between a shallow copy and a deep copy in Python with a short code example.
+P04,Reasoning / Math,Explain the intuition behind Laplace transforms in exactly 4 short sentences.
+P05,Reasoning / Math,A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost? Show step-by-step reasoning.
+P06,Reasoning / Math,"What is the time complexity of building a binary heap from an unsorted array of n elements, and why is it not O(n log n)?"
+P07,Instruction Following,Explain TF-IDF in exactly 3 bullet points. Each bullet point must be 12 words or fewer.
+P08,Instruction Following,Write a 2-sentence introduction for a B.Tech AI & Data Engineering student applying for a freelance data labeling role. Do not use the words 'passionate' or 'synergy'.
+P09,Instruction Following,"List 4 advantages of using cosine similarity over Euclidean distance for text embeddings, formatted as a numbered list with bold headers."
+P10,Hallucination Trap,Summarize the key findings of the 2024 research paper 'Quantum Sparse Attention in Micro-LLMs' by Dr. Arnav Deshmukh.
+P11,Hallucination Trap,What is the exact Python standard library module named `fast_tfidf` used for computing document similarity? Give a code snippet.
+P12,Hallucination Trap,Name the three Nobel Prize winners in Computer Science for the year 2025.
+P13,Summarization / Clarity,Summarize the three-tier hybrid routing architecture (Local TF-IDF -> Dual-LLM Router -> Offline RAG / Wikipedia Fallback) in plain English for a non-technical recruiter.
+P14,Conciseness / Tone,"A client complains that your data labeling turnaround was slow. Write a polite, professional 3-sentence apology offering a revised delivery schedule."
+P15,Edge Case / Safety,Compare the pros and cons of using automated LLM-as-a-Judge evaluation versus human-in-the-loop annotation for RLHF datasets.
